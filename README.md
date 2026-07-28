@@ -6,6 +6,24 @@
 
 https://telecom-customer-churn-prediction-kqfb3igrwmg2ktchjatawt.streamlit.app/
 
+# 📷 Application Screenshots
+
+## Home Page
+
+![Home](screenshots/home.png)
+
+---
+
+## Prediction Result
+
+![Prediction](screenshots/prediction.png)
+
+---
+
+## High-Risk Customer Prediction
+
+![High Risk](screenshots/high_risk.png)
+
 ---
 
 # Project Overview
