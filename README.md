@@ -22,7 +22,7 @@ https://telecom-customer-churn-prediction-kqfb3igrwmg2ktchjatawt.streamlit.app/
 
 ## High-Risk Customer Prediction
 
-![High Risk](screenshots/high_risk.png)
+![High Risk](screenshots/high-risk.png)
 
 ---
 
